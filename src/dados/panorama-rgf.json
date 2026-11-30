@@ -1,13 +1,13 @@
 {
- "geradoEm": "2026-11-26",
+ "geradoEm": "2026-11-30",
  "fonte": "Tesouro Nacional (Siconfi), RGF mais recente de cada prefeitura",
  "brasil": {
   "municipios": 5570,
-  "comNumero": 5501,
-  "alerta": 791,
-  "prudencial": 505,
-  "acimaDoLimite": 519,
-  "rgfAtrasado": 186,
+  "comNumero": 5532,
+  "alerta": 796,
+  "prudencial": 513,
+  "acimaDoLimite": 524,
+  "rgfAtrasado": 172,
   "numerosQueNaoFecham": 48,
   "semRgf": 16
  },
@@ -24,21 +24,21 @@
   },
   "AL": {
    "municipios": 102,
-   "comNumero": 97,
+   "comNumero": 102,
    "alerta": 17,
-   "prudencial": 14,
-   "acimaDoLimite": 19,
-   "rgfAtrasado": 7,
+   "prudencial": 15,
+   "acimaDoLimite": 21,
+   "rgfAtrasado": 6,
    "numerosQueNaoFecham": 1,
    "semRgf": 0
   },
   "AM": {
    "municipios": 62,
    "comNumero": 62,
-   "alerta": 17,
+   "alerta": 16,
    "prudencial": 10,
    "acimaDoLimite": 11,
-   "rgfAtrasado": 16,
+   "rgfAtrasado": 15,
    "numerosQueNaoFecham": 0,
    "semRgf": 0
   },
@@ -46,16 +46,16 @@
    "municipios": 16,
    "comNumero": 16,
    "alerta": 3,
-   "prudencial": 1,
+   "prudencial": 0,
    "acimaDoLimite": 7,
-   "rgfAtrasado": 5,
+   "rgfAtrasado": 3,
    "numerosQueNaoFecham": 2,
    "semRgf": 0
   },
   "BA": {
    "municipios": 417,
    "comNumero": 417,
-   "alerta": 68,
+   "alerta": 69,
    "prudencial": 63,
    "acimaDoLimite": 84,
    "rgfAtrasado": 16,
@@ -64,10 +64,10 @@
   },
   "CE": {
    "municipios": 184,
-   "comNumero": 179,
+   "comNumero": 184,
    "alerta": 37,
-   "prudencial": 33,
-   "acimaDoLimite": 12,
+   "prudencial": 34,
+   "acimaDoLimite": 13,
    "rgfAtrasado": 0,
    "numerosQueNaoFecham": 0,
    "semRgf": 0
@@ -84,11 +84,11 @@
   },
   "GO": {
    "municipios": 246,
-   "comNumero": 240,
-   "alerta": 38,
-   "prudencial": 27,
-   "acimaDoLimite": 39,
-   "rgfAtrasado": 8,
+   "comNumero": 246,
+   "alerta": 37,
+   "prudencial": 30,
+   "acimaDoLimite": 41,
+   "rgfAtrasado": 6,
    "numerosQueNaoFecham": 6,
    "semRgf": 0
   },
@@ -104,11 +104,11 @@
   },
   "MG": {
    "municipios": 853,
-   "comNumero": 841,
-   "alerta": 129,
-   "prudencial": 61,
+   "comNumero": 850,
+   "alerta": 131,
+   "prudencial": 62,
    "acimaDoLimite": 25,
-   "rgfAtrasado": 16,
+   "rgfAtrasado": 14,
    "numerosQueNaoFecham": 4,
    "semRgf": 0
   },
@@ -138,17 +138,17 @@
    "alerta": 15,
    "prudencial": 25,
    "acimaDoLimite": 57,
-   "rgfAtrasado": 19,
+   "rgfAtrasado": 18,
    "numerosQueNaoFecham": 8,
    "semRgf": 6
   },
   "PB": {
    "municipios": 223,
-   "comNumero": 222,
-   "alerta": 38,
+   "comNumero": 219,
+   "alerta": 37,
    "prudencial": 30,
-   "acimaDoLimite": 40,
-   "rgfAtrasado": 1,
+   "acimaDoLimite": 41,
+   "rgfAtrasado": 0,
    "numerosQueNaoFecham": 0,
    "semRgf": 0
   },
@@ -164,7 +164,7 @@
   },
   "PI": {
    "municipios": 224,
-   "comNumero": 224,
+   "comNumero": 223,
    "alerta": 22,
    "prudencial": 13,
    "acimaDoLimite": 9,
@@ -174,11 +174,11 @@
   },
   "PR": {
    "municipios": 399,
-   "comNumero": 388,
-   "alerta": 63,
-   "prudencial": 20,
+   "comNumero": 395,
+   "alerta": 66,
+   "prudencial": 21,
    "acimaDoLimite": 22,
-   "rgfAtrasado": 28,
+   "rgfAtrasado": 27,
    "numerosQueNaoFecham": 3,
    "semRgf": 4
   },
@@ -225,21 +225,21 @@
   "RS": {
    "municipios": 497,
    "comNumero": 492,
-   "alerta": 47,
+   "alerta": 48,
    "prudencial": 26,
    "acimaDoLimite": 16,
    "rgfAtrasado": 1,
-   "numerosQueNaoFecham": 0,
+   "numerosQueNaoFecham": 1,
    "semRgf": 0
   },
   "SC": {
    "municipios": 295,
-   "comNumero": 292,
+   "comNumero": 293,
    "alerta": 27,
    "prudencial": 2,
    "acimaDoLimite": 3,
-   "rgfAtrasado": 5,
-   "numerosQueNaoFecham": 1,
+   "rgfAtrasado": 4,
+   "numerosQueNaoFecham": 0,
    "semRgf": 1
   },
   "SE": {
@@ -254,11 +254,11 @@
   },
   "SP": {
    "municipios": 645,
-   "comNumero": 638,
-   "alerta": 68,
-   "prudencial": 34,
-   "acimaDoLimite": 21,
-   "rgfAtrasado": 26,
+   "comNumero": 640,
+   "alerta": 69,
+   "prudencial": 36,
+   "acimaDoLimite": 20,
+   "rgfAtrasado": 24,
    "numerosQueNaoFecham": 6,
    "semRgf": 0
   },
@@ -274,15 +274,15 @@
   }
  },
  "anterior": {
-  "geradoEm": "2026-11-19",
+  "geradoEm": "2026-11-26",
   "brasil": {
    "municipios": 5570,
-   "comNumero": 5521,
-   "alerta": 799,
-   "prudencial": 508,
-   "acimaDoLimite": 522,
-   "rgfAtrasado": 203,
-   "numerosQueNaoFecham": 44,
+   "comNumero": 5501,
+   "alerta": 791,
+   "prudencial": 505,
+   "acimaDoLimite": 519,
+   "rgfAtrasado": 186,
+   "numerosQueNaoFecham": 48,
    "semRgf": 16
   },
   "porUf": {
@@ -298,21 +298,21 @@
    },
    "AL": {
     "municipios": 102,
-    "comNumero": 98,
+    "comNumero": 97,
     "alerta": 17,
     "prudencial": 14,
-    "acimaDoLimite": 20,
-    "rgfAtrasado": 9,
+    "acimaDoLimite": 19,
+    "rgfAtrasado": 7,
     "numerosQueNaoFecham": 1,
     "semRgf": 0
    },
    "AM": {
     "municipios": 62,
     "comNumero": 62,
-    "alerta": 16,
-    "prudencial": 11,
+    "alerta": 17,
+    "prudencial": 10,
     "acimaDoLimite": 11,
-    "rgfAtrasado": 17,
+    "rgfAtrasado": 16,
     "numerosQueNaoFecham": 0,
     "semRgf": 0
    },
@@ -329,7 +329,7 @@
    "BA": {
     "municipios": 417,
     "comNumero": 417,
-    "alerta": 69,
+    "alerta": 68,
     "prudencial": 63,
     "acimaDoLimite": 84,
     "rgfAtrasado": 16,
@@ -338,10 +338,10 @@
    },
    "CE": {
     "municipios": 184,
-    "comNumero": 184,
+    "comNumero": 179,
     "alerta": 37,
-    "prudencial": 34,
-    "acimaDoLimite": 13,
+    "prudencial": 33,
+    "acimaDoLimite": 12,
     "rgfAtrasado": 0,
     "numerosQueNaoFecham": 0,
     "semRgf": 0
@@ -358,12 +358,12 @@
    },
    "GO": {
     "municipios": 246,
-    "comNumero": 242,
+    "comNumero": 240,
     "alerta": 38,
-    "prudencial": 26,
-    "acimaDoLimite": 40,
-    "rgfAtrasado": 10,
-    "numerosQueNaoFecham": 5,
+    "prudencial": 27,
+    "acimaDoLimite": 39,
+    "rgfAtrasado": 8,
+    "numerosQueNaoFecham": 6,
     "semRgf": 0
    },
    "MA": {
@@ -378,12 +378,12 @@
    },
    "MG": {
     "municipios": 853,
-    "comNumero": 846,
-    "alerta": 132,
-    "prudencial": 63,
-    "acimaDoLimite": 24,
-    "rgfAtrasado": 17,
-    "numerosQueNaoFecham": 3,
+    "comNumero": 841,
+    "alerta": 129,
+    "prudencial": 61,
+    "acimaDoLimite": 25,
+    "rgfAtrasado": 16,
+    "numerosQueNaoFecham": 4,
     "semRgf": 0
    },
    "MS": {
@@ -398,29 +398,29 @@
    },
    "MT": {
     "municipios": 142,
-    "comNumero": 138,
-    "alerta": 12,
+    "comNumero": 140,
+    "alerta": 13,
     "prudencial": 2,
     "acimaDoLimite": 1,
-    "rgfAtrasado": 11,
+    "rgfAtrasado": 10,
     "numerosQueNaoFecham": 3,
     "semRgf": 2
    },
    "PA": {
     "municipios": 144,
-    "comNumero": 136,
-    "alerta": 14,
+    "comNumero": 137,
+    "alerta": 15,
     "prudencial": 25,
     "acimaDoLimite": 57,
-    "rgfAtrasado": 20,
+    "rgfAtrasado": 19,
     "numerosQueNaoFecham": 8,
-    "semRgf": 7
+    "semRgf": 6
    },
    "PB": {
     "municipios": 223,
-    "comNumero": 223,
+    "comNumero": 222,
     "alerta": 38,
-    "prudencial": 31,
+    "prudencial": 30,
     "acimaDoLimite": 40,
     "rgfAtrasado": 1,
     "numerosQueNaoFecham": 0,
@@ -428,11 +428,11 @@
    },
    "PE": {
     "municipios": 185,
-    "comNumero": 183,
+    "comNumero": 184,
     "alerta": 27,
-    "prudencial": 28,
+    "prudencial": 30,
     "acimaDoLimite": 32,
-    "rgfAtrasado": 1,
+    "rgfAtrasado": 0,
     "numerosQueNaoFecham": 0,
     "semRgf": 0
    },
@@ -448,13 +448,13 @@
    },
    "PR": {
     "municipios": 399,
-    "comNumero": 387,
-    "alerta": 67,
+    "comNumero": 388,
+    "alerta": 63,
     "prudencial": 20,
     "acimaDoLimite": 22,
-    "rgfAtrasado": 32,
-    "numerosQueNaoFecham": 2,
-    "semRgf": 3
+    "rgfAtrasado": 28,
+    "numerosQueNaoFecham": 3,
+    "semRgf": 4
    },
    "RJ": {
     "municipios": 92,
@@ -462,7 +462,7 @@
     "alerta": 14,
     "prudencial": 5,
     "acimaDoLimite": 10,
-    "rgfAtrasado": 8,
+    "rgfAtrasado": 7,
     "numerosQueNaoFecham": 2,
     "semRgf": 0
    },
@@ -482,7 +482,7 @@
     "alerta": 4,
     "prudencial": 4,
     "acimaDoLimite": 2,
-    "rgfAtrasado": 2,
+    "rgfAtrasado": 1,
     "numerosQueNaoFecham": 0,
     "semRgf": 0
    },
@@ -492,14 +492,14 @@
     "alerta": 5,
     "prudencial": 3,
     "acimaDoLimite": 4,
-    "rgfAtrasado": 2,
+    "rgfAtrasado": 1,
     "numerosQueNaoFecham": 0,
     "semRgf": 0
    },
    "RS": {
     "municipios": 497,
-    "comNumero": 497,
-    "alerta": 50,
+    "comNumero": 492,
+    "alerta": 47,
     "prudencial": 26,
     "acimaDoLimite": 16,
     "rgfAtrasado": 1,
@@ -508,12 +508,12 @@
    },
    "SC": {
     "municipios": 295,
-    "comNumero": 294,
+    "comNumero": 292,
     "alerta": 27,
     "prudencial": 2,
     "acimaDoLimite": 3,
-    "rgfAtrasado": 6,
-    "numerosQueNaoFecham": 0,
+    "rgfAtrasado": 5,
+    "numerosQueNaoFecham": 1,
     "semRgf": 1
    },
    "SE": {
@@ -528,10 +528,10 @@
    },
    "SP": {
     "municipios": 645,
-    "comNumero": 642,
+    "comNumero": 638,
     "alerta": 68,
-    "prudencial": 35,
-    "acimaDoLimite": 22,
+    "prudencial": 34,
+    "acimaDoLimite": 21,
     "rgfAtrasado": 26,
     "numerosQueNaoFecham": 6,
     "semRgf": 0
