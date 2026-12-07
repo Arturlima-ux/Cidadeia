@@ -1,16 +1,16 @@
 {
- "geradoEm": "2026-12-04",
+ "geradoEm": "2026-12-07",
  "fonte": "ObrasGov (Cadastro Integrado de Projetos de Investimento)",
  "brasil": {
-  "paralisadas": 834,
+  "paralisadas": 835,
   "inacabadas": 1030,
-  "emExecucao": 21166
+  "emExecucao": 21177
  },
  "porUf": {
   "AC": {
    "paralisadas": 12,
    "inacabadas": 13,
-   "emExecucao": 294
+   "emExecucao": 295
   },
   "AL": {
    "paralisadas": 12,
@@ -45,7 +45,7 @@
   "ES": {
    "paralisadas": 6,
    "inacabadas": 28,
-   "emExecucao": 258
+   "emExecucao": 259
   },
   "GO": {
    "paralisadas": 37,
@@ -55,12 +55,12 @@
   "MA": {
    "paralisadas": 108,
    "inacabadas": 51,
-   "emExecucao": 1459
+   "emExecucao": 1461
   },
   "MG": {
    "paralisadas": 89,
    "inacabadas": 93,
-   "emExecucao": 1829
+   "emExecucao": 1832
   },
   "MS": {
    "paralisadas": 23,
@@ -75,7 +75,7 @@
   "PA": {
    "paralisadas": 83,
    "inacabadas": 31,
-   "emExecucao": 1003
+   "emExecucao": 1005
   },
   "PB": {
    "paralisadas": 37,
@@ -90,7 +90,7 @@
   "PI": {
    "paralisadas": 24,
    "inacabadas": 69,
-   "emExecucao": 1068
+   "emExecucao": 1069
   },
   "PR": {
    "paralisadas": 12,
@@ -100,7 +100,7 @@
   "RJ": {
    "paralisadas": 24,
    "inacabadas": 39,
-   "emExecucao": 565
+   "emExecucao": 566
   },
   "RN": {
    "paralisadas": 52,
@@ -120,7 +120,7 @@
   "RS": {
    "paralisadas": 41,
    "inacabadas": 40,
-   "emExecucao": 1443
+   "emExecucao": 1444
   },
   "SC": {
    "paralisadas": 15,
@@ -133,9 +133,9 @@
    "emExecucao": 371
   },
   "SP": {
-   "paralisadas": 19,
+   "paralisadas": 20,
    "inacabadas": 75,
-   "emExecucao": 1728
+   "emExecucao": 1727
   },
   "TO": {
    "paralisadas": 9,
