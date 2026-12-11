@@ -1,26 +1,26 @@
 {
- "geradoEm": "2026-12-07",
+ "geradoEm": "2026-12-11",
  "fonte": "ObrasGov (Cadastro Integrado de Projetos de Investimento)",
  "brasil": {
   "paralisadas": 835,
-  "inacabadas": 1030,
-  "emExecucao": 21177
+  "inacabadas": 1031,
+  "emExecucao": 21189
  },
  "porUf": {
   "AC": {
    "paralisadas": 12,
    "inacabadas": 13,
-   "emExecucao": 295
+   "emExecucao": 296
   },
   "AL": {
    "paralisadas": 12,
    "inacabadas": 24,
-   "emExecucao": 477
+   "emExecucao": 476
   },
   "AM": {
    "paralisadas": 26,
    "inacabadas": 22,
-   "emExecucao": 577
+   "emExecucao": 579
   },
   "AP": {
    "paralisadas": 5,
@@ -30,7 +30,7 @@
   "BA": {
    "paralisadas": 57,
    "inacabadas": 65,
-   "emExecucao": 1734
+   "emExecucao": 1736
   },
   "CE": {
    "paralisadas": 33,
@@ -50,12 +50,12 @@
   "GO": {
    "paralisadas": 37,
    "inacabadas": 95,
-   "emExecucao": 802
+   "emExecucao": 803
   },
   "MA": {
    "paralisadas": 108,
    "inacabadas": 51,
-   "emExecucao": 1461
+   "emExecucao": 1463
   },
   "MG": {
    "paralisadas": 89,
@@ -75,7 +75,7 @@
   "PA": {
    "paralisadas": 83,
    "inacabadas": 31,
-   "emExecucao": 1005
+   "emExecucao": 1006
   },
   "PB": {
    "paralisadas": 37,
@@ -84,8 +84,8 @@
   },
   "PE": {
    "paralisadas": 36,
-   "inacabadas": 44,
-   "emExecucao": 1011
+   "inacabadas": 45,
+   "emExecucao": 1012
   },
   "PI": {
    "paralisadas": 24,
@@ -100,7 +100,7 @@
   "RJ": {
    "paralisadas": 24,
    "inacabadas": 39,
-   "emExecucao": 566
+   "emExecucao": 568
   },
   "RN": {
    "paralisadas": 52,
@@ -115,7 +115,7 @@
   "RR": {
    "paralisadas": 9,
    "inacabadas": 15,
-   "emExecucao": 245
+   "emExecucao": 247
   },
   "RS": {
    "paralisadas": 41,
@@ -125,7 +125,7 @@
   "SC": {
    "paralisadas": 15,
    "inacabadas": 37,
-   "emExecucao": 545
+   "emExecucao": 546
   },
   "SE": {
    "paralisadas": 7,
@@ -135,7 +135,7 @@
   "SP": {
    "paralisadas": 20,
    "inacabadas": 75,
-   "emExecucao": 1727
+   "emExecucao": 1725
   },
   "TO": {
    "paralisadas": 9,
