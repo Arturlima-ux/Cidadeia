@@ -1,146 +1,146 @@
 {
- "geradoEm": "2026-12-15",
+ "geradoEm": "2026-12-17",
  "fonte": "ObrasGov (Cadastro Integrado de Projetos de Investimento)",
  "brasil": {
-  "paralisadas": 836,
-  "inacabadas": 1031,
-  "emExecucao": 21196
+  "paralisadas": 856,
+  "inacabadas": 1465,
+  "emExecucao": 22234
  },
  "porUf": {
   "AC": {
-   "paralisadas": 12,
-   "inacabadas": 13,
-   "emExecucao": 296
+   "paralisadas": 13,
+   "inacabadas": 17,
+   "emExecucao": 299
   },
   "AL": {
    "paralisadas": 12,
-   "inacabadas": 24,
-   "emExecucao": 476
+   "inacabadas": 44,
+   "emExecucao": 532
   },
   "AM": {
-   "paralisadas": 26,
-   "inacabadas": 22,
-   "emExecucao": 579
+   "paralisadas": 25,
+   "inacabadas": 35,
+   "emExecucao": 635
   },
   "AP": {
    "paralisadas": 5,
-   "inacabadas": 34,
-   "emExecucao": 250
+   "inacabadas": 39,
+   "emExecucao": 259
   },
   "BA": {
    "paralisadas": 57,
-   "inacabadas": 65,
-   "emExecucao": 1738
+   "inacabadas": 100,
+   "emExecucao": 1884
   },
   "CE": {
-   "paralisadas": 33,
-   "inacabadas": 17,
-   "emExecucao": 1062
+   "paralisadas": 34,
+   "inacabadas": 37,
+   "emExecucao": 1158
   },
   "DF": {
-   "paralisadas": 6,
-   "inacabadas": 3,
-   "emExecucao": 188
+   "paralisadas": 7,
+   "inacabadas": 4,
+   "emExecucao": 189
   },
   "ES": {
-   "paralisadas": 6,
-   "inacabadas": 28,
-   "emExecucao": 259
+   "paralisadas": 8,
+   "inacabadas": 35,
+   "emExecucao": 298
   },
   "GO": {
-   "paralisadas": 37,
-   "inacabadas": 95,
-   "emExecucao": 803
+   "paralisadas": 36,
+   "inacabadas": 124,
+   "emExecucao": 840
   },
   "MA": {
-   "paralisadas": 109,
-   "inacabadas": 51,
-   "emExecucao": 1462
+   "paralisadas": 110,
+   "inacabadas": 86,
+   "emExecucao": 1575
   },
   "MG": {
-   "paralisadas": 89,
-   "inacabadas": 93,
-   "emExecucao": 1832
+   "paralisadas": 91,
+   "inacabadas": 117,
+   "emExecucao": 1954
   },
   "MS": {
    "paralisadas": 23,
-   "inacabadas": 13,
-   "emExecucao": 500
+   "inacabadas": 20,
+   "emExecucao": 507
   },
   "MT": {
-   "paralisadas": 29,
-   "inacabadas": 18,
-   "emExecucao": 503
+   "paralisadas": 33,
+   "inacabadas": 46,
+   "emExecucao": 502
   },
   "PA": {
    "paralisadas": 83,
-   "inacabadas": 31,
-   "emExecucao": 1006
+   "inacabadas": 50,
+   "emExecucao": 1098
   },
   "PB": {
    "paralisadas": 37,
-   "inacabadas": 32,
-   "emExecucao": 887
+   "inacabadas": 43,
+   "emExecucao": 901
   },
   "PE": {
-   "paralisadas": 36,
-   "inacabadas": 45,
-   "emExecucao": 1012
+   "paralisadas": 34,
+   "inacabadas": 59,
+   "emExecucao": 1057
   },
   "PI": {
-   "paralisadas": 24,
-   "inacabadas": 69,
-   "emExecucao": 1069
+   "paralisadas": 26,
+   "inacabadas": 89,
+   "emExecucao": 1080
   },
   "PR": {
-   "paralisadas": 12,
-   "inacabadas": 51,
-   "emExecucao": 871
+   "paralisadas": 11,
+   "inacabadas": 67,
+   "emExecucao": 870
   },
   "RJ": {
-   "paralisadas": 24,
-   "inacabadas": 39,
-   "emExecucao": 568
+   "paralisadas": 28,
+   "inacabadas": 63,
+   "emExecucao": 610
   },
   "RN": {
    "paralisadas": 52,
-   "inacabadas": 19,
-   "emExecucao": 666
+   "inacabadas": 26,
+   "emExecucao": 680
   },
   "RO": {
-   "paralisadas": 23,
-   "inacabadas": 49,
-   "emExecucao": 271
+   "paralisadas": 22,
+   "inacabadas": 59,
+   "emExecucao": 285
   },
   "RR": {
-   "paralisadas": 9,
-   "inacabadas": 15,
+   "paralisadas": 10,
+   "inacabadas": 21,
    "emExecucao": 247
   },
   "RS": {
-   "paralisadas": 41,
-   "inacabadas": 40,
-   "emExecucao": 1445
+   "paralisadas": 44,
+   "inacabadas": 61,
+   "emExecucao": 1415
   },
   "SC": {
-   "paralisadas": 15,
-   "inacabadas": 37,
-   "emExecucao": 546
+   "paralisadas": 14,
+   "inacabadas": 48,
+   "emExecucao": 547
   },
   "SE": {
-   "paralisadas": 7,
-   "inacabadas": 28,
-   "emExecucao": 371
+   "paralisadas": 9,
+   "inacabadas": 33,
+   "emExecucao": 378
   },
   "SP": {
-   "paralisadas": 20,
-   "inacabadas": 75,
-   "emExecucao": 1725
+   "paralisadas": 23,
+   "inacabadas": 104,
+   "emExecucao": 1885
   },
   "TO": {
    "paralisadas": 9,
-   "inacabadas": 25,
-   "emExecucao": 564
+   "inacabadas": 38,
+   "emExecucao": 549
   }
  }
 }
