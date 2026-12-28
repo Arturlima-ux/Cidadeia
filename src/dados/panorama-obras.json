@@ -1,10 +1,10 @@
 {
- "geradoEm": "2026-12-24",
+ "geradoEm": "2026-12-28",
  "fonte": "ObrasGov (Cadastro Integrado de Projetos de Investimento)",
  "brasil": {
   "paralisadas": 862,
   "inacabadas": 1468,
-  "emExecucao": 22457
+  "emExecucao": 22461
  },
  "porUf": {
   "AC": {
@@ -65,7 +65,7 @@
   "MS": {
    "paralisadas": 23,
    "inacabadas": 20,
-   "emExecucao": 509
+   "emExecucao": 510
   },
   "MT": {
    "paralisadas": 32,
@@ -75,7 +75,7 @@
   "PA": {
    "paralisadas": 83,
    "inacabadas": 50,
-   "emExecucao": 1112
+   "emExecucao": 1113
   },
   "PB": {
    "paralisadas": 37,
@@ -115,7 +115,7 @@
   "RR": {
    "paralisadas": 10,
    "inacabadas": 21,
-   "emExecucao": 254
+   "emExecucao": 255
   },
   "RS": {
    "paralisadas": 45,
@@ -135,7 +135,7 @@
   "SP": {
    "paralisadas": 26,
    "inacabadas": 104,
-   "emExecucao": 1898
+   "emExecucao": 1899
   },
   "TO": {
    "paralisadas": 9,
