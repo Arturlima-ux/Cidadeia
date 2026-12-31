@@ -1,16 +1,16 @@
 {
- "geradoEm": "2026-12-28",
+ "geradoEm": "2026-12-31",
  "fonte": "ObrasGov (Cadastro Integrado de Projetos de Investimento)",
  "brasil": {
   "paralisadas": 862,
-  "inacabadas": 1468,
-  "emExecucao": 22461
+  "inacabadas": 1469,
+  "emExecucao": 22477
  },
  "porUf": {
   "AC": {
    "paralisadas": 13,
    "inacabadas": 17,
-   "emExecucao": 299
+   "emExecucao": 300
   },
   "AL": {
    "paralisadas": 12,
@@ -40,12 +40,12 @@
   "DF": {
    "paralisadas": 7,
    "inacabadas": 4,
-   "emExecucao": 191
+   "emExecucao": 194
   },
   "ES": {
    "paralisadas": 9,
    "inacabadas": 35,
-   "emExecucao": 306
+   "emExecucao": 307
   },
   "GO": {
    "paralisadas": 36,
@@ -60,17 +60,17 @@
   "MG": {
    "paralisadas": 91,
    "inacabadas": 117,
-   "emExecucao": 1969
+   "emExecucao": 1970
   },
   "MS": {
    "paralisadas": 23,
    "inacabadas": 20,
-   "emExecucao": 510
+   "emExecucao": 511
   },
   "MT": {
    "paralisadas": 32,
    "inacabadas": 46,
-   "emExecucao": 506
+   "emExecucao": 508
   },
   "PA": {
    "paralisadas": 83,
@@ -84,8 +84,8 @@
   },
   "PE": {
    "paralisadas": 34,
-   "inacabadas": 59,
-   "emExecucao": 1073
+   "inacabadas": 60,
+   "emExecucao": 1074
   },
   "PI": {
    "paralisadas": 26,
@@ -100,12 +100,12 @@
   "RJ": {
    "paralisadas": 30,
    "inacabadas": 63,
-   "emExecucao": 612
+   "emExecucao": 613
   },
   "RN": {
    "paralisadas": 52,
    "inacabadas": 26,
-   "emExecucao": 684
+   "emExecucao": 686
   },
   "RO": {
    "paralisadas": 22,
@@ -115,7 +115,7 @@
   "RR": {
    "paralisadas": 10,
    "inacabadas": 21,
-   "emExecucao": 255
+   "emExecucao": 256
   },
   "RS": {
    "paralisadas": 45,
@@ -125,17 +125,17 @@
   "SC": {
    "paralisadas": 14,
    "inacabadas": 48,
-   "emExecucao": 551
+   "emExecucao": 549
   },
   "SE": {
    "paralisadas": 9,
    "inacabadas": 33,
-   "emExecucao": 385
+   "emExecucao": 386
   },
   "SP": {
    "paralisadas": 26,
    "inacabadas": 104,
-   "emExecucao": 1899
+   "emExecucao": 1902
   },
   "TO": {
    "paralisadas": 9,
